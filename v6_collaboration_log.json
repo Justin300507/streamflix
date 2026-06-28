@@ -1,0 +1,49 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "A Netflix\u2011style on\u2011demand video streaming platform",
+      "data": {
+        "features": 8,
+        "user_stories": 9,
+        "must_have": [
+          "User Authentication & Authorization",
+          "Content Catalog & Browsing",
+          "Adaptive Video Playback",
+          "Watchlist Management",
+          "Admin Content Management Console"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "30 endpoints across 9 files",
+      "data": {
+        "endpoints": 30
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The proposed architecture covers most core features but misses several key endpoints required by the product spec and lacks explicit security and pagi",
+      "data": {
+        "critical_issues": 3,
+        "auth_endpoints": 32,
+        "pagination_required": 7
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 61/100",
+      "data": {
+        "total_time": 31.48,
+        "can_export": false
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
